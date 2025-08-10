@@ -1,0 +1,15 @@
+G:\c# fundamental\Inventory Management System\Inventory Management System\bin\Debug\net5.0\Inventory Management System.exe
+G:\c# fundamental\Inventory Management System\Inventory Management System\bin\Debug\net5.0\Inventory Management System.deps.json
+G:\c# fundamental\Inventory Management System\Inventory Management System\bin\Debug\net5.0\Inventory Management System.runtimeconfig.json
+G:\c# fundamental\Inventory Management System\Inventory Management System\bin\Debug\net5.0\Inventory Management System.runtimeconfig.dev.json
+G:\c# fundamental\Inventory Management System\Inventory Management System\bin\Debug\net5.0\Inventory Management System.dll
+G:\c# fundamental\Inventory Management System\Inventory Management System\bin\Debug\net5.0\Inventory Management System.pdb
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\Inventory Management System.GeneratedMSBuildEditorConfig.editorconfig
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\Inventory Management System.AssemblyInfoInputs.cache
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\Inventory Management System.AssemblyInfo.cs
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\Inventory Management System.csproj.CoreCompileInputs.cache
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\Inventory Management System.dll
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\refint\Inventory Management System.dll
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\Inventory Management System.pdb
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\Inventory Management System.genruntimeconfig.cache
+G:\c# fundamental\Inventory Management System\Inventory Management System\obj\Debug\net5.0\ref\Inventory Management System.dll

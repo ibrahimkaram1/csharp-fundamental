@@ -1,0 +1,15 @@
+G:\c# fundamental\Quiz Game\Quiz Game\bin\Debug\net5.0\Quiz Game.exe
+G:\c# fundamental\Quiz Game\Quiz Game\bin\Debug\net5.0\Quiz Game.deps.json
+G:\c# fundamental\Quiz Game\Quiz Game\bin\Debug\net5.0\Quiz Game.runtimeconfig.json
+G:\c# fundamental\Quiz Game\Quiz Game\bin\Debug\net5.0\Quiz Game.runtimeconfig.dev.json
+G:\c# fundamental\Quiz Game\Quiz Game\bin\Debug\net5.0\Quiz Game.dll
+G:\c# fundamental\Quiz Game\Quiz Game\bin\Debug\net5.0\Quiz Game.pdb
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\Quiz Game.GeneratedMSBuildEditorConfig.editorconfig
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\Quiz Game.AssemblyInfoInputs.cache
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\Quiz Game.AssemblyInfo.cs
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\Quiz Game.csproj.CoreCompileInputs.cache
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\Quiz Game.dll
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\refint\Quiz Game.dll
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\Quiz Game.pdb
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\Quiz Game.genruntimeconfig.cache
+G:\c# fundamental\Quiz Game\Quiz Game\obj\Debug\net5.0\ref\Quiz Game.dll

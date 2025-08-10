@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VyeZ4jcucDQ=",
+  "success": true,
+  "projectFilePath": "G:\\c# fundamental\\Task Tracker project\\Task Tracker project\\Task Tracker project.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mohamed\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}

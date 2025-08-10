@@ -1,0 +1,15 @@
+G:\c# fundamental\Task Tracker project\Task Tracker project\bin\Debug\net5.0\Task Tracker project.exe
+G:\c# fundamental\Task Tracker project\Task Tracker project\bin\Debug\net5.0\Task Tracker project.deps.json
+G:\c# fundamental\Task Tracker project\Task Tracker project\bin\Debug\net5.0\Task Tracker project.runtimeconfig.json
+G:\c# fundamental\Task Tracker project\Task Tracker project\bin\Debug\net5.0\Task Tracker project.runtimeconfig.dev.json
+G:\c# fundamental\Task Tracker project\Task Tracker project\bin\Debug\net5.0\Task Tracker project.dll
+G:\c# fundamental\Task Tracker project\Task Tracker project\bin\Debug\net5.0\Task Tracker project.pdb
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\Task Tracker project.GeneratedMSBuildEditorConfig.editorconfig
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\Task Tracker project.AssemblyInfoInputs.cache
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\Task Tracker project.AssemblyInfo.cs
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\Task Tracker project.csproj.CoreCompileInputs.cache
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\Task Tracker project.dll
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\refint\Task Tracker project.dll
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\Task Tracker project.pdb
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\Task Tracker project.genruntimeconfig.cache
+G:\c# fundamental\Task Tracker project\Task Tracker project\obj\Debug\net5.0\ref\Task Tracker project.dll

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Quiz Game": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

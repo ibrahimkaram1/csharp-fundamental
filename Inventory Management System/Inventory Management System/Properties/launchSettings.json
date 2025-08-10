@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Inventory Management System": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
